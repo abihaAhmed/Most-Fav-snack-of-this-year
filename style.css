@@ -1,0 +1,56 @@
+body {
+    background-color: #f5e9d8;
+    font-family: Arial, sans-serif;
+    color: #4b2b20;
+    text-align: center;
+    margin: 0;
+}
+
+.container {
+    width: 600px;
+    margin: auto;
+    padding: 30px;
+}
+
+h1 {
+    font-size: 38px;
+}
+
+h2 {
+    color: #80533c;
+}
+
+img {
+    width: 400px;
+    max-width: 500px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.winner {
+    color: #8b4513;
+    font-size: 45px;
+}
+
+.intro {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.about {
+    background-color: #e8d4bc;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 30px 0;
+}
+
+.about p {
+    line-height: 1.6;
+}
+
+.footer {
+    margin-top: 40px;
+    color: #80533c;
+    font-style: italic;
+}
